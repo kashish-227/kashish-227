@@ -1,4 +1,47 @@
-## Hi there 👋
+Hi, I'm Kashish Chaudhary 👋
+
+💻 Computer Science Engineering Student | Aspiring Software Developer
+
+Welcome to my GitHub profile!
+
+I'm a B.Tech Computer Science Engineering student who loves learning new technologies and building practical projects.
+
+👩‍💻 About Me
+
+- 🎓 B.Tech CSE – 4th Year
+- 🌱 Learning and exploring software development
+- 💡 Interested in Web Development
+- 🚀 Building projects and improving my technical skills
+- 🎯 Goal: To become a skilled Software Developer
+
+🛠️ Technical Skills
+
+- HTML
+- CSS
+- JavaScript
+- Python (Basic)
+
+📂 Featured Projects
+
+- 🛒 E-Commerce Website
+- 🌐 Responsive Website
+- 📄 Landing Page
+- ✅ To-Do List Application
+- 📱 Mobile Based Management System
+
+📊 What I'm Working On
+
+- Improving my coding skills
+- Learning new development technologies
+- Creating practical projects
+
+🤝 Connect With Me
+
+- GitHub: https://github.com/kashish-227
+
+---
+
+⭐ Thanks for visiting my profile!
 
 <!--
 **kashish-227/kashish-227** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
