@@ -44,11 +44,7 @@ I'm a B.Tech Computer Science Engineering student who loves learning new technol
 🤝 Connect With Me
 
 - GitHub: https://github.com/kashish-227
-## 📊 GitHub Statistics
 
-<img src="https://github-readme-stats.vercel.app/api?username=kashish-227&show_icons=true&theme=tokyonight" width="100%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kashish-227&layout=compact&theme=tokyonight" width="100%" />
 ⭐ Thanks for visiting my profile!
 ---
 
