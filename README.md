@@ -33,7 +33,7 @@ I'm a B.Tech Computer Science Engineering student who loves learning new technol
 - 🌐 Responsive Website
 - 📄 Landing Page
 - ✅ To-Do List Application
-- 📱 Mobile Based Management System
+  
 
 📊 What I'm Working On
 
