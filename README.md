@@ -48,6 +48,13 @@ I'm a B.Tech Computer Science Engineering student who loves learning new technol
 ---
 
 ⭐ Thanks for visiting my profile!
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kashish-227&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kashish-227&layout=compact&theme=tokyonight)
 
 <!--
 **kashish-227/kashish-227** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
